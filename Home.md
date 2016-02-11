@@ -16,8 +16,8 @@ So far, we made a first version of a wiki to test a potential structure for maki
 
 ### Key documents
 
-- [Problem statement](https://github.com/18F/doi-extractives-data/wiki/Problem-Statement/)
-- [Project hypotheses](https://github.com/18F/doi-extractives-data/wiki/Hypotheses/)
-- [Research branch](https://github.com/18F/doi-extractives-data/tree/research/research)
+- [Problem statement](https://github.com/meiqimichelle/s4s/wiki/Problem-statement)
+- [Project hypotheses](#)
+- [Research branch](#)
 
 
