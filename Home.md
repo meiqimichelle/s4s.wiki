@@ -17,7 +17,7 @@ So far, we made a first version of a wiki to test a potential structure for maki
 ### Key documents
 
 - [Problem statement](https://github.com/meiqimichelle/s4s/wiki/Problem-statement)
-- [Project hypotheses](#)
+- [Project hypotheses](https://github.com/meiqimichelle/s4s/wiki/Hypotheses)
 - [Research branch](#)
 
 
