@@ -16,3 +16,10 @@ Assumption: the reason drylands scientists do not collaborate with participatory
 * Will: result in research that connects/interacts more with end users of the environment
 * We will know we are right when: we see research and policies that reference stakeholder feedback; local people report relative satisfaction with suggested research outcomes/policy implementations
 
+
+
+### Assumptions
+
+* Current freely available resources on participatory methods aren't meeting the need of drylands scientists (ie, we need to build up and write content)
+
+
